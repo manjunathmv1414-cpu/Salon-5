@@ -10,18 +10,30 @@ import {
   ServiceCategory,
 } from '../types';
 
+import heroIndianBeautyImg from '../assets/images/hero_indian_beauty_1795602772584.jpg';
+import bridalRoyalImg from '../assets/images/bridal_royal_portrait_1795602774478.jpg';
+import bridalDetailImg from '../assets/images/bridal_detail_makeup_1795602774775.jpg';
+import hairWavesImg from '../assets/images/hair_artistry_waves_1795602776182.jpg';
+import hairSalonImg from '../assets/images/hair_styling_salon_1795602775538.jpg';
+import spaSanctuaryImg from '../assets/images/spa_sanctuary_wide_1795602780041.jpg';
+import spaBotanicalsImg from '../assets/images/spa_ritual_botanicals_1795602779346.jpg';
+import nailMacroImg from '../assets/images/nail_artistry_macro_1795602780459.jpg';
+import facialGlowImg from '../assets/images/facial_glow_ritual_1795602782105.jpg';
+import beautyFlatlayImg from '../assets/images/beauty_essentials_flatlay_1795602784018.jpg';
+import salonInteriorImg from '../assets/images/salon_interior_lounge_1795602783970.jpg';
+
 export const IMAGES = {
-  heroIndianBeauty: '/src/assets/images/hero_indian_beauty_1795602772584.jpg',
-  bridalRoyal: '/src/assets/images/bridal_royal_portrait_1795602774478.jpg',
-  bridalDetail: '/src/assets/images/bridal_detail_makeup_1795602774775.jpg',
-  hairWaves: '/src/assets/images/hair_artistry_waves_1795602776182.jpg',
-  hairSalon: '/src/assets/images/hair_styling_salon_1795602775538.jpg',
-  spaSanctuary: '/src/assets/images/spa_sanctuary_wide_1795602780041.jpg',
-  spaBotanicals: '/src/assets/images/spa_ritual_botanicals_1795602779346.jpg',
-  nailMacro: '/src/assets/images/nail_artistry_macro_1795602780459.jpg',
-  facialGlow: '/src/assets/images/facial_glow_ritual_1795602782105.jpg',
-  beautyFlatlay: '/src/assets/images/beauty_essentials_flatlay_1795602784018.jpg',
-  salonInterior: '/src/assets/images/salon_interior_lounge_1795602783970.jpg',
+  heroIndianBeauty: heroIndianBeautyImg,
+  bridalRoyal: bridalRoyalImg,
+  bridalDetail: bridalDetailImg,
+  hairWaves: hairWavesImg,
+  hairSalon: hairSalonImg,
+  spaSanctuary: spaSanctuaryImg,
+  spaBotanicals: spaBotanicalsImg,
+  nailMacro: nailMacroImg,
+  facialGlow: facialGlowImg,
+  beautyFlatlay: beautyFlatlayImg,
+  salonInterior: salonInteriorImg,
 } as const;
 
 export function formatINR(amount: number): string {
