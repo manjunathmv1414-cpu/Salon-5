@@ -1,0 +1,8 @@
+{
+  "name": "Aaranya — Luxury Indian Salon, Spa & Bridal Studio",
+  "description": "Your Beauty. Your Ritual. Your Signature. Contemporary Indian luxury salon, hair artistry, bridal studio, skincare, nail artistry, and Ayurvedic spa destination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
